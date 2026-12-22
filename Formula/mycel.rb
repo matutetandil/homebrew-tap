@@ -1,8 +1,8 @@
 class Mycel < Formula
   desc "Declarative microservice runtime: describe what connects to what, and it runs the service"
   homepage "https://github.com/matutetandil/mycel"
-  url "https://github.com/matutetandil/mycel/archive/refs/tags/v3.19.0.tar.gz"
-  sha256 "ff507e4513b1f385b7adf716dcc8ac1258dc518995e2686909f0e02dccd1df03"
+  url "https://github.com/matutetandil/mycel/archive/refs/tags/v3.20.0.tar.gz"
+  sha256 "8c4d816d9df36c8947a0db5a5436ddb6c8bf06710763b6d75e76f2184b60f0ef"
   license "MIT"
   head "https://github.com/matutetandil/mycel.git", branch: "main"
 
